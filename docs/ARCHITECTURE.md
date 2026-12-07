@@ -96,3 +96,7 @@ The privacy guarantee is enforced by the placement of the AES key in the URL fra
 - `Cache-Control: no-store, no-cache` on every response — defense against any intermediate cache holding on to a transient 404.
 
 None of these are the privacy guarantee itself. The privacy guarantee is one line of HTTP spec.
+
+## Why no stateless / emoji links
+
+Links that carry the compressed destination inside themselves, in the style of ha.mr, were evaluated and rejected. So were emoji-encoded links. See [DECISION-stateless-emoji-links.md](DECISION-stateless-emoji-links.md).
